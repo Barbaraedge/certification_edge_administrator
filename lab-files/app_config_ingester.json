@@ -1,0 +1,19 @@
+{
+    "ingestorMqttInfluxdb": {
+        "inputs": [
+            {
+                "bucketInflux": "bbrbucket",
+                "deviceDisplayName": "cnc01_oee",
+                "measurementInflux": "cnc01",
+                "type": "read"
+            }
+        ],
+        "system": {
+            "bucketAutoCreate": true,
+            "bucketAutoCreateRetention": "90d",
+            "debugLevel": "info",
+            "forceType": true
+        },
+        "skipped": []
+    }
+}

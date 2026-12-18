@@ -1,0 +1,14 @@
+{
+    "industrial_data_simulator": {
+        "system": {
+            "debugLevel": "info"
+        },
+        "inputs": [
+            {
+                "deviceDisplayName": "cnc01",
+                "csvSourceFile": "cnc01_timeseries_2h_5s.csv",
+                "writeGapTimeMs": 5000
+            }
+        ]
+    }
+}
